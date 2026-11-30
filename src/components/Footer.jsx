@@ -1,16 +1,27 @@
 function Footer() {
   return (
     <footer className="footer">
-      <h3>CHEF.</h3>
+
+      <h3>ARUTH IRAN HETTIARACHCHI</h3>
 
       <p>
-        Creating beautiful desserts with passion and creativity.
+        Professional Pastry Chef | Crafting Beautiful
+        Desserts with Passion.
       </p>
 
-      <p>
-        © {new Date().getFullYear()} Pastry Chef Portfolio.
+      <div className="footer-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <p className="copyright">
+        © {new Date().getFullYear()} Aruth Iran Hettiarachchi.
         All Rights Reserved.
       </p>
+
     </footer>
   );
 }
