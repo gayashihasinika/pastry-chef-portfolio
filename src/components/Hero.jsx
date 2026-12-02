@@ -57,7 +57,7 @@ function Hero() {
           <div className="hero-bottom-info">
 
             <div>
-              <span className="hero-info-number">04</span>
+              <span className="hero-info-number">07</span>
               <span className="hero-info-text">
                 Professional<br />Experiences
               </span>
@@ -82,7 +82,7 @@ function Hero() {
           <div className="hero-image-frame">
 
             <img
-              src="/images/chef-profile.png"
+              src="./images/chef-profile.png"
               alt="Aruth Iran Hettiarachchi - Professional Pastry Chef"
             />
 

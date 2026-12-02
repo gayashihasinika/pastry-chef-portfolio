@@ -8,13 +8,13 @@ function About() {
         <div className="about-visual">
           <div className="about-image-frame">
             <img
-              src="/images/chef-profile.png"
+              src="./images/chef-profile.png"
               alt="Aruth Iran Hettiarachchi - Professional Pastry Chef"
             />
           </div>
 
           <div className="about-experience-card">
-            <span className="experience-years">04</span>
+            <span className="experience-years">07</span>
             <div>
               <h3>Professional</h3>
               <p>Kitchen Experiences</p>
@@ -94,7 +94,7 @@ function About() {
 
           {/* CV BUTTON */}
           <a
-            href="/Aruth_Iran_Hettiarachchi_CV.pdf"
+            href="./Aruth_Iran_Hettiarachchi_CV.pdf"
             download="Aruth_Iran_Hettiarachchi_CV.pdf"
             className="about-cv-button"
           >

@@ -1,10 +1,22 @@
 
 const experiences = [
   {
+    position: "DCDP – Pastry Kitchen",
+    company: "Cafe Wayfarer Limited",
+    location: "Limestone House, DIFC, United Arab Emirates",
+    period: "15 October 2025 – 06 April 2026",
+    responsibilities: [
+      "Supervise and support daily pastry kitchen operations.",
+      "Prepare and present a variety of pastries, cakes, and desserts.",
+      "Ensure food quality, consistency, and proper presentation.",
+      "Guide junior team members and maintain food safety and hygiene standards.",
+    ],
+  },
+  {
     position: "Commi 1 – Pastry Kitchen",
     company: "Cafe Wayfarer Limited",
     location: "Limestone House, DIFC, United Arab Emirates",
-    period: "15 October 2024 – 06 April 2026",
+    period: "15 October 2024 – 15 October 2025",
     responsibilities: [
       "Prepared and presented a variety of pastries and desserts.",
       "Managed daily pastry kitchen operations and food preparation.",
